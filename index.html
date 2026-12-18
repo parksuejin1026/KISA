@@ -157,7 +157,7 @@ let mode = "exam";
 let reviewIndex = 0;
 const labels = ["①", "②", "③", "④"];
 const storageKey = "jeongcheosan-2026-quiz-v1";
-const blank = () => ({answers:{}, checked:{}, index:0});
+const blank = () => ({answers:{}, checked:{}, index:0, choiceOrders:{}});
 let saved;
 let legacy;
 try {
@@ -205,10 +205,27 @@ function status(index) {
 function originalErrors() {
   return questions().flatMap((q,i) => attempt().checked[i] && attempt().answers[i] !== q.answer ? [i] : []);
 }
+function answerState() {
+  return mode === "retry" || mode === "retry-review" ? attempt().retry : attempt();
+}
 function viewState() {
-  if (mode === "retry") return attempt().retry;
-  if (mode === "exam") return attempt();
-  return {...(mode === "retry-review" ? attempt().retry : attempt()), index:reviewIndex};
+  return mode.includes("review") ? {...answerState(), index:reviewIndex} : answerState();
+}
+function choiceOrder(index) {
+  const state = answerState();
+  const orders = state.choiceOrders ??= {};
+  if (orders[index]) return orders[index];
+  const order = questions()[index].options.map((_,i) => i);
+  // Answered questions from older versions keep their original displayed numbers.
+  const hasHistory = state.answers[index] !== undefined || state.checked?.[index] || state.graded;
+  if (!hasHistory) {
+    for (let i = order.length-1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i+1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
+  }
+  orders[index] = order;
+  return order;
 }
 function setIndex(i) {
   if (mode === "review" || mode === "retry-review") reviewIndex = i;
@@ -269,18 +286,21 @@ function renderQuestion(indices) {
     figure.alt = `${active} 회차 ${q.n}번 문제 원문`;
     const preview = element("details","","figure-preview");
     preview.open = true;
-    preview.append(element("summary","문제 그림·원문"),figure);
+    preview.append(element("summary","문제 그림·원문 (원본 번호)"),figure);
     container.append(preview);
   }
   const choices = element("div", "", "choice-list");
   choices.setAttribute("role","group");
   choices.setAttribute("aria-label","선택지");
-  q.options.forEach((option, j) => {
+  const order = choiceOrder(i);
+  order.forEach((j, position) => {
+    const option = q.options[j];
     const button = element("button", "", "choice");
     button.type = "button";
-    button.dataset.choice = j;
+    button.dataset.choice = position;
+    button.dataset.answer = j;
     button.setAttribute("aria-pressed", String(chosen === j));
-    button.append(element("span", labels[j], "number"), element("span", option.replace(/\s*\n\s*/g," ")));
+    button.append(element("span", labels[position], "number"), element("span", option.replace(/\s*\n\s*/g," ")));
     if (checked && j === q.answer) button.classList.add("correct");
     if (checked && j === chosen && chosen !== q.answer) button.classList.add("wrong");
     button.disabled = checked;
@@ -288,7 +308,7 @@ function renderQuestion(indices) {
       state.answers[i] = j;
       if (mode === "exam" && filter.value === "unanswered") filter.value = "all";
       render();
-      document.querySelector(`[data-choice="${j}"]`)?.focus();
+      document.querySelector(`[data-choice="${position}"]`)?.focus();
     });
     choices.append(button);
   });
@@ -298,7 +318,7 @@ function renderQuestion(indices) {
     box.id = "feedback";
     box.tabIndex = -1;
     const outcome = chosen === undefined ? "미응답" : chosen === q.answer ? "정답" : "오답";
-    const result = element("strong", `${outcome} · 정답 ${labels[q.answer]}${chosen === undefined ? "" : ` · 내 답 ${labels[chosen]}`}`);
+    const result = element("strong", `${outcome} · 정답 ${labels[order.indexOf(q.answer)]}${chosen === undefined ? "" : ` · 내 답 ${labels[order.indexOf(chosen)]}`}`);
     const details = element("details");
     details.append(element("summary", `상세 개념 · ${q.topic}`), element("p", q.detail));
     const guide = window.studyGuide?.find(item => item.match.test(q.topic));
@@ -420,7 +440,7 @@ function switchMode(next, restart = false) {
   const errors = originalErrors();
   if (next !== "exam" && !errors.length) return;
   if (next === "retry" && (!attempt().retry || restart)) {
-    attempt().retry = {answers:{}, index:errors[0], graded:false};
+    attempt().retry = {answers:{}, index:errors[0], graded:false, choiceOrders:{}};
   }
   mode = next;
   filter.value = "all";
