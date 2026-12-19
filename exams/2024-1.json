@@ -1,1 +1,962 @@
-[{"n":1,"prompt":"라우팅(Routing) 프로토콜이 아닌 것은?","options":["BGP","OSPF","SMTP","RIP"],"answer":2,"image":"","sourcePage":1,"topic":"라우팅과 메일","reason":"SMTP는 이메일을 전송해요. BGP·OSPF·RIP는 라우팅에 쓰여요.","detail":"BGP는 자율 시스템 사이의 경로를 교환하고, OSPF와 RIP는 주로 자율 시스템 내부에서 사용해요. SMTP는 응용 계층의 메일 전송 프로토콜이에요."},{"n":2,"prompt":"디렉터리 구조 중 중앙에 마스터 파일 디렉터리가 있고그,  아래에\n  사용자별로 서로 다른 파일 디렉터리가 있는 구조는?","options":["1단계 디렉터리 구조","2단계 디렉터리 구조","트리 디렉터리 구조","비순환 그래프 디렉터리 구조"],"answer":1,"image":"","sourcePage":1,"topic":"디렉터리 구조","detail":"마스터 파일 디렉터리 아래에 사용자별 파일 디렉터리가 있어요. 같은 파일 이름을 사용자별로 가질 수 있어요. 트리 구조는 사용자 디렉터리 아래에 하위 디렉터리를 여러 단계 둘 수 있어요.","reason":"마스터 파일 디렉터리 아래에 사용자별 파일 디렉터리가 있어요."},{"n":3,"prompt":"프로세스의 정의 중 틀린 것은?","options":["동기적 행위를 일으키는 주체","실행중인 프로그램","PCB를 가진 프로그램","프로세서가 할당되는 실체"],"answer":0,"image":"","sourcePage":1,"topic":"프로세스","detail":"프로세스는 CPU를 할당받아 실행되는 프로그램이에요. 프로세스마다 실행 상태와 PCB가 있으며 여러 프로세스는 비동기적으로 진행할 수 있어요.","reason":"프로세스는 CPU를 할당받아 실행되는 프로그램이에요."},{"n":4,"prompt":"아키텍처 설계에서 뷰의 종류가 아닌 것은?","options":["물리적 뷰","논리적 뷰","프로세스 뷰","배포 뷰"],"answer":0,"image":"","sourcePage":1,"topic":"아키텍처 4+1 뷰","detail":"논리 뷰는 기능 구조, 프로세스 뷰는 실행·동시성, 구현 뷰는 소스 구성, 배포 뷰는 하드웨어 배치를 다뤄요. 유스케이스가 네 관점을 연결해요. 보기의 ‘물리적 뷰’는 이 자료에서 배포 뷰와 구분한 명칭이에요.","reason":"논리 뷰는 기능 구조, 프로세스 뷰는 실행·동시성, 구현 뷰는 소스 구성, 배포 뷰는 하드웨어 배치를 다뤄요."},{"n":5,"prompt":"사용자 인터페이스(User Interface)에 대한 설명으로 틀린 것은?","options":["사용자와 시스템이 정보를 주고받는 상호 작용이 잘 이루어지\n   도록 하는 장치나 소프트웨어를 의미한다.","편리한 유지보수를 위해 개발자 중심으로 설계되어야 한다.","배우기가 용이하고 쉽게 사용할 수 있도록 만들어져야 한다.","사용자 요구사항이 UI에 반영될 수 있도록 구성해야 한다."],"answer":1,"image":"","sourcePage":1,"topic":"사용자 중심 UI","detail":"사용 과정의 이해와 조작 편의가 우선이에요. 반복되는 화면에서 명칭과 구조를 일관되게 하고, 요청 결과와 복구 방법을 사용자 관점에서 표시해요.","reason":"사용 과정의 이해와 조작 편의가 우선이에요."},{"n":6,"prompt":"GoF(Gang of Four)의 디자인 패턴 중 데코레이터(Decorator)에\n  대한 설명으로 옳지 않은 것은?","options":["구조 패턴에 속한다.","호환성이 없는 클래스들의 인터페이스를 다른 클래스가 이용\n   할 수 있도록 변환해준다.","객체 간의 결합을 통해 능동적으로 기능들을 확장할 수 있다.","임의의 객체에 부가적인 기능을 추가하기 위해 다른 객체들을\n   덧붙이는 방식으로 구현한다."],"answer":1,"image":"","sourcePage":1,"topic":"Decorator와 Adapter","reason":"인터페이스를 호환되게 변환하는 설명은 Adapter예요.","detail":"Decorator는 같은 인터페이스의 객체를 감싸 동작을 추가해요. 예를 들어 입력 스트림을 버퍼링 스트림으로 감쌀 수 있어요."},{"n":7,"prompt":"RR(Round Robin) 스케줄링에서 시간 할당량이 커질 경우 어떤\n    스케줄링과 같은 효과를 얻는가?","options":["HRN","FCFS(FIFO)","SJF","SRT"],"answer":1,"image":"","sourcePage":1,"topic":"라운드 로빈","reason":"할당량이 충분히 크면 각 작업이 첫 차례에 완료되어 FCFS와 같아져요.","detail":"RR은 준비 큐의 앞에서 작업을 꺼내 정해진 시간만 실행해요. 끝나지 않은 작업은 큐 뒤로 돌아가요. 할당량이 너무 작으면 문맥 교환이 잦아져요."},{"n":8,"prompt":"FIFO 스케줄링에서 작업 도착 시간과 CPU 사용 시간은 다음 표와\n   같다모든.   작업들의 평균 대기 시간은 얼마인가?\n\n       작업     도착 시간     CPU 사용시간\n\n             1             0             4\n\n             2             1             10\n\n             3             4             1\n\n             4             8             7","options":["5","5.5","13.75","3.25"],"answer":0,"image":"data:image/webp;base64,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","sourcePage":1,"topic":"FIFO 평균 대기 시간","detail":"작업 시작 시각은 0, 4, 14, 15예요. 도착 시각 0, 1, 4, 8을 빼면 0, 3, 10, 7이고 평균은 5예요.","reason":"작업 시작 시각은 0, 4, 14, 15예요."},{"n":9,"prompt":"소프트웨어 아키텍처 설계 시 고려사항이 아닌 것은?","options":["개발자와 사용자 간의 의사소통 도구로 활용될 수 있어야 한다.","이해하기 쉽고명확하게,     작성해야 한다.","재사용이 불가능하도록 설계해야 한다.","이해 관계자들의 품질 요구사항을 반영하여 품질 속성을 결정\n       한다."],"answer":2,"image":"","sourcePage":1,"topic":"아키텍처 설계","reason":"재사용이 불가능하도록 설계한다는 설명이 틀렸어요.","detail":"아키텍처는 구성 요소와 관계, 품질 요구를 문서화해요. 사용성·변경 용이성·가용성 등 중요한 품질 속성에 맞춰 설계 결정을 내려요."},{"n":10,"prompt":"다음 중 가장 결합도가 강한 것은?","options":["Data Coupling","Stamp Coupling","Content Coupling","Control Coupling"],"answer":2,"image":"","sourcePage":1,"topic":"내용 결합도","detail":"다른 모듈의 내부 자료나 코드에 직접 접근하는 내용 결합도가 가장 강해요. 자료 결합은 필요한 값만 전달하므로 결합이 약해요.","reason":"다른 모듈의 내부 자료나 코드에 직접 접근하는 내용 결합도가 가장 강해요."},{"n":11,"prompt":"다음 중 빌드 자동화 도구가 아닌 것은?","options":["Fedora","Gradle","Jenkins","Maven"],"answer":0,"image":"","sourcePage":1,"topic":"빌드 자동화","reason":"Fedora는 리눅스 배포판이에요.","detail":"Gradle·Maven은 의존성 관리, 컴파일, 패키징을 자동화해요. Jenkins는 이런 도구를 실행하여 빌드·테스트 파이프라인을 자동화할 수 있어요."},{"n":12,"prompt":"UNIX 시스템에서 파일의 권한 모드 설정에 관한 명령어는?","options":["chmod","cp","ls","chown"],"answer":0,"image":"","sourcePage":1,"topic":"UNIX 파일 권한","detail":"chmod는 읽기·쓰기·실행 권한을 바꿔요. chown은 소유자를 바꾸고, ls는 파일 목록을 보여 줘요. 예를 들어 chmod 755는 소유자에게 rwx, 나머지에게 r-x를 줘요.","reason":"chmod는 읽기·쓰기·실행 권한을 바꿔요."},{"n":13,"prompt":"소프트웨어의 개발 과정에서 소프트웨어의 변경 사항을 관리하기\n   위해 개발된 일련의 활동은?","options":["정규화","프로토타입","통합 테스트","형상 관리"],"answer":3,"image":"","sourcePage":1,"topic":"형상 관리","reason":"개발 산출물의 변경 사항을 통제하고 추적하는 활동은 형상 관리예요.","detail":"코드·문서·환경 설정을 형상 항목으로 관리해요. 기준선을 정하면 특정 버전의 구성과 이후 변경 내용을 확인할 수 있어요."},{"n":14,"prompt":"LAN의 한 종류인 100Base-T 네트워크에서 사용되는 전송 매체는?","options":["Coaxial cable","Optical cable","UTP cable","Microwave cable"],"answer":2,"image":"","sourcePage":1,"topic":"고속 이더넷","detail":"100BASE-T 계열은 연선 케이블을 사용해 100 Mb/s급 이더넷을 구현해요. 100BASE-TX는 대표적인 UTP 기반 규격이에요.","reason":"100BASE-T 계열은 연선 케이블을 사용해 100 Mb/s급 이더넷을 구현해요."},{"n":15,"prompt":"연산 P, V와 정수 변수를 이용하여 동기화 문제를 해결하는 것은?","options":["Critical Section","Monitor","Semaphore","Mutual Exclusion"],"answer":2,"image":"","sourcePage":2,"topic":"세마포어","reason":"P·V 연산과 정수 값을 사용하는 동기화 기법은 세마포어예요.","detail":"P는 자원 확보를 시도하고, 사용 가능한 자원이 없으면 대기해요. V는 자원을 반환해 대기 중인 작업이 진행할 수 있게 해요."},{"n":16,"prompt":"파이프 필터 형태의 소프트웨어 아키텍처에 대한 설명으로 옳은\n  것은?","options":["노드와 간선으로 구성된다.","계층 모델이라고도 한다.","서브 시스템이 입력 데이터를 받아 처리하고 결과를 다음 서브\n    시스템으로 넘겨주는 과정을 반복한다.","3개의 서브 시스템모델뷰제어으로(      ,     ,      )  구성되어 있다."],"answer":2,"image":"","sourcePage":2,"topic":"파이프–필터","reason":"필터가 입력을 처리하고 결과를 다음 필터에 넘기는 구조예요.","detail":"필터는 변환, 파이프는 전달을 담당해요. 예를 들어 로그 입력 → 오류 추출 → 형식 변환의 단계로 구성할 수 있어요."},{"n":17,"prompt":"다음 설명에 해당하는 용어는?\n\n   소프트웨어의 구현 단계에서 발생할 수 있는 보안 취약점\n   들을 최소화하기 위해 보안 요소들을 고려하며 코딩하는\n   것을 의미하며, 보안 취약점을 사전에 대응하여 안정성과\n   신뢰성을 확보하기 위해 사용된다.","options":["SDLC","Secure Coding","CLASP","OWASP"],"answer":1,"image":"","sourcePage":2,"topic":"시큐어 코딩","reason":"구현 중에 취약점을 줄이도록 보안 요소를 고려해 코딩하는 활동이에요.","detail":"신뢰할 수 없는 입력을 검증하고, 민감한 정보의 노출을 줄이며, 데이터가 명령으로 해석되지 않도록 안전한 API를 사용해요."},{"n":18,"prompt":"데이터 전송 방식 중 패킷 교환 방식에 대한 설명으로 틀린 것은?","options":["가상 회선 방식과 데이터그램 방식이 있다.","전송에 실패한 패킷의 경우 재전송이 가능하다.","패킷 단위로 헤더를 추가하므로 패킷별 오버헤드가 발생한다.","실시간 전송이나 대량의 데이터 전송에 적합하다."],"answer":3,"image":"","sourcePage":2,"topic":"패킷 교환","reason":"패킷 교환은 지연 변동이 생길 수 있어 실시간 전송에 적합하다고 일반화하기 어려워요.","detail":"데이터그램은 각 패킷이 독립적으로 전달되고, 가상 회선은 송수신 사이에 논리적 경로를 설정해요. 재전송은 이를 제공하는 계층이나 프로토콜이 처리해요."},{"n":19,"prompt":"자원 보호 기법 중 접근 제어 행렬에서 수평으로 있는 각 행들만을\n  따온 것으로서 각 영역에 대한 권한은 객체와 그 객체에 허용된\n  연산자로 구성되는 것은?","options":["Global Table","Access Control List","Capability List","Lock/Key"],"answer":2,"image":"","sourcePage":2,"topic":"접근 제어 행렬","reason":"수평 행은 주체별 권한 목록이므로 Capability List예요.","detail":"예를 들어 Alice의 행은 읽을 수 있는 파일들을 보여 줘요. 반대로 파일의 열은 해당 파일에 접근할 수 있는 사용자 목록인 ACL에 해당해요."},{"n":20,"prompt":"가상기억장치에 대한 설명으로 옳지 않은 것은?","options":["기억공간의 확장을 위한 것이다.","주소 변환 작업이 필요하다.","소프트웨어적인 방법이다.","주기억장치를 보조기억장치처럼 사용한다."],"answer":3,"image":"","sourcePage":2,"topic":"가상 메모리","detail":"보조기억장치를 이용해 주기억장치보다 큰 주소 공간을 사용할 수 있게 해요. 접근 중인 페이지가 RAM에 없으면 페이지 폴트가 발생해 필요한 페이지를 적재해요.","reason":"보조기억장치를 이용해 주기억장치보다 큰 주소 공간을 사용할 수 있게 해요."},{"n":21,"prompt":"다음은 아이디와 암호를 입력하는 로그인 창을 JavaScript로 구현한\n 것이다괄호.      (㉠㉣~  )에 들어갈 적합한 속성은?\n\n      <html>\n       <body>\n           <( ㉠   ) ( ㉡   )=\"post\" ( ㉢   )=\"log01.jsp\">\n           <p>아이디<input type=\"text\" name=\"id\"></p>\n           <p>암호<input type=\"password\" name=\"pw\"></p>\n           <( ㉣   )>\n       </body>\n      </html>","options":["㉠ form, ㉡ action, ㉢ method, ㉣ /form","㉠ form, ㉡ method, ㉢ action, ㉣ /form","㉠ function, ㉡ form, ㉢ method, ㉣ /function","㉠ function, ㉡ action, ㉢ form, ㉣ /function"],"answer":1,"image":"","sourcePage":2,"topic":"HTML 폼","detail":"form 안에 입력을 두고, method에 GET·POST 등 전송 방식을 지정하며 action에 제출 URL을 둬요.","reason":"해당 문항의 판별 기준과 예시는 아래 상세 개념에서 확인할 수 있어요."},{"n":22,"prompt":"특정 모듈에 대해서 존재하는 처리 요소들 간의 기능적 연관성을\n  의미하는 것으로 입력이나 에러 처리 같은 유사한 기능을 행하는\n  요소끼리 하나의 요소로 묶는 응집도는?","options":["교환적 응집도","순차적 응집도","논리적 응집도","절차적 응집도"],"answer":2,"image":"","sourcePage":2,"topic":"논리적 응집도","detail":"입력·오류 처리 등 논리적으로 비슷한 기능을 한 모듈에 넣고, 호출 조건으로 그중 하나를 선택하는 방식이에요.","reason":"해당 문항의 판별 기준과 예시는 아래 상세 개념에서 확인할 수 있어요."},{"n":23,"prompt":"다음 중 가장 결합도가 강한 것은?","options":["Data Coupling","Stamp Coupling","Content Coupling","Control Coupling"],"answer":2,"image":"","sourcePage":2,"topic":"내용 결합도","detail":"다른 모듈의 내부 자료나 코드에 직접 접근하는 내용 결합도가 가장 강해요. 자료 결합은 필요한 값만 전달하므로 결합이 약해요.","reason":"다른 모듈의 내부 자료나 코드에 직접 접근하는 내용 결합도가 가장 강해요."},{"n":24,"prompt":"C언어에서 상수를 정의할 때 사용하는 예약어는?","options":["#include","#define","#valuable","#function"],"answer":1,"image":"","sourcePage":2,"topic":"C 매크로 상수","detail":"#define SIZE 10은 전처리 단계에서 토큰을 치환하는 지시문이에요. const int size = 10은 형식이 있는 읽기 전용 객체를 선언해요.","reason":"#define SIZE 10은 전처리 단계에서 토큰을 치환하는 지시문이에요."},{"n":25,"prompt":"외부 변수(External Variable)에 대한 설명으로 옳지 않은 것은?","options":["외부 변수는 함수 밖에서 선언한다.","초기화하지 않으면 자동으로 0으로 초기화 된다.","함수가 종료되면 값도 소멸된다.","다른 파일에서 선언된 변수를 참조할 경우 초기화 할 수 없다."],"answer":2,"image":"","sourcePage":2,"topic":"C 외부 변수","reason":"함수가 끝나도 함수 밖 변수는 값이 유지돼요.","detail":"파일 범위 변수는 정적 저장 기간을 가져 실행 내내 존재해요. 다른 번역 단위의 변수를 extern으로 참조하는 선언은 정의와 구별돼요."},{"n":26,"prompt":"다음은 1000까지의 7의 배수를 모두 합하는 JavaScript 코드이다.\n  괄호(㉠㉡,    )에 들어갈 알맞은 예약어는?\n\n   …생략…\n      <script>\n         var r = 0,  i = 0;\n               ( ㉠   ) {\n                       i =  i + 1;\n                     if (i%7 == 0) {\n                  r = r + i;\n                     }\n               } ( ㉡   )  (i < 1000);\n           console.log(r);\n      </script>\n   …생략…","options":["㉠-do, ㉡-while","㉠-do, ㉡-loop","㉠-while, ㉡-do","㉠-loop, ㉡-do"],"answer":0,"image":"data:image/webp;base64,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","sourcePage":2,"topic":"do–while 반복","detail":"본문을 먼저 한 번 실행하고 그 다음 조건을 검사해요. 7의 배수를 더할 때 현재 값을 누적하고 7씩 증가시키는 순서를 확인하세요.","reason":"본문을 먼저 한 번 실행하고 그 다음 조건을 검사해요."},{"n":27,"prompt":"자바스크립트에서 배열에 데이터를 입력하고자 할 때 사용하는\n  메소드는?","options":["push","add","pop","shift"],"answer":0,"image":"","sourcePage":2,"topic":"JavaScript 배열 push","detail":"push는 배열 끝에 원소를 추가하고 새 길이를 반환해요. pop은 맨 끝 원소를 제거해 반환해요.","reason":"push는 배열 끝에 원소를 추가하고 새 길이를 반환해요."},{"n":28,"prompt":"다음과 같이 HTML 문서를 작성했을 때 노란색 배경을 갖는 셀의\n  위치는?\n\n      <html>\n           <style>\n                tr:nth-child(even) { background-color:yellow; }\n           </style>\n         <body>\n              <table>\n                <thead>\n                       <tr>\n                         <th></th>\n                        </tr>\n                 </thead>\n                   <tfoot>\n                       <tr>\n                         <td></td>\n                        </tr>\n                   </tfoot>\n                <tbody>\n                       <tr>\n                         <td></td>\n                        </tr>\n                       <tr>\n                         <td></td>\n                        </tr>\n                 </tbody>\n              </table>\n         </body>\n      </html>","options":["1행","2행","3행","4행"],"answer":2,"image":"","sourcePage":3,"topic":"CSS 구조 선택자","reason":"tbody의 두 번째 tr이 선택되고, 화면 전체에서는 세 번째 행이에요.","detail":":nth-child는 부모마다 순서를 다시 세요. thead와 tfoot에 각각 하나씩 있는 tr은 모두 자기 부모의 첫 번째 자식이에요."},{"n":29,"prompt":"다음 중 C 언어에서 수학 함수를 사용하기 위해 추가해야 하는\n  라이브러리는?","options":["stdio.h","math.h","stdlib.h","time.h"],"answer":1,"image":"","sourcePage":3,"topic":"C 표준 헤더","detail":"sqrt, pow 같은 수학 함수는 math.h에 선언돼요. stdio.h는 입출력, stdlib.h는 동적 할당과 문자열의 수 변환 등을 제공해요.","reason":"sqrt, pow 같은 수학 함수는 math.h에 선언돼요."},{"n":30,"prompt":"객체지향의 주요 개념에 대한 설명으로 틀린 것은?","options":["캡슐화는 상위 클래스에서 속성이나 연산을 전달받아 새로운\n   형태의 클래스로 확장하여 사용하는 것을 의미한다.","객체는 실세계에 존재하거나 생각할 수 있는 것을 말한다.","클래스는 하나 이상의 유사한 객체들을 묶어 공통된 특성을\n   표현한 것이다.","다형성은 상속받은 여러 개의 하위 객체들이 다른 형태의 특성\n   을 갖는 객체로 이용될 수 있는 성질이다."],"answer":0,"image":"","sourcePage":3,"topic":"캡슐화와 정보 은닉","detail":"내부 데이터와 동작을 객체 안에 묶고 공개 메서드로 필요한 부분만 노출해요. 구현 변경이 호출자에게 전파되는 범위가 줄어요.","reason":"내부 데이터와 동작을 객체 안에 묶고 공개 메서드로 필요한 부분만 노출해요."},{"n":31,"prompt":"바람직한 소프트웨어 설계 지침이 아닌 것은?","options":["적당한 모듈의 크기를 유지한다.","모듈 간의 접속 관계를 분석하여 복잡도와 중복을 줄인다.","모듈 간의 결합도는 강할수록 바람직하다.","모듈 간의 효과적인 제어를 위해 설계에서 계층적 자료 조직이\n   제시되어야 한다."],"answer":2,"image":"","sourcePage":3,"topic":"모듈 설계","detail":"모듈 사이의 결합은 낮추고 모듈 내부의 응집은 높여요. 예를 들어 다른 모듈의 내부 변수에 직접 접근하는 대신 공개 인터페이스를 호출해요.","reason":"모듈 사이의 결합은 낮추고 모듈 내부의 응집은 높여요."},{"n":32,"prompt":"추상 클래스에 대한 설명으로 틀린 것은?","options":["자식 클래스에서 구현하려는 기능들의 공통점만을 모은 것이다.","인스턴스 생성이 불가능하다.","부모 클래스에서 상속받아 구체화한다.","자식 클래스의 인스턴스를 생성하는 방식으로 사용한다."],"answer":2,"image":"","sourcePage":3,"topic":"추상 클래스 상속 방향","reason":"PDF 답은 ③이에요. 자식이 추상 부모를 상속해 구체화하는 방향을 기억하세요.","detail":"③은 주체가 생략되어 표현이 애매해요. 일반적인 예로 abstract class Shape를 class Circle extends Shape가 상속하고 필요한 메서드를 구현해요."},{"n":33,"prompt":"JavaScript에서 다음 그림과 같은 창을 띄우기 위해 사용한 명령어로\n  옳은 것은?","options":["alert(“title”, “default”)","prompt(“title”, “default”)","alert(“default”, “title”)","prompt(“default”, “title”)"],"answer":1,"image":"data:image/webp;base64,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","sourcePage":3,"topic":"JavaScript prompt","reason":"안내 문구 title과 기본값 default가 있는 입력창은 prompt(\"title\", \"default\")로 띄워요.","detail":"prompt는 입력 문자열 또는 취소 시 null을 반환해요. confirm은 불리언 값을 반환하고 alert는 메시지만 표시해요."},{"n":34,"prompt":"모듈을 설계하기 위해서 바람직한 응집도(Cohesion)와 결합도\n    (Coupling)의 관계는?","options":["응집도는 약하고 결합도는 강해야 한다.","응집도는 강하고 결합도는 약해야 한다.","응집도도 약하고 결합도도 약해야 한다.","응집도도 강하고 결합도도 강해야 한다."],"answer":1,"image":"","sourcePage":3,"topic":"모듈 독립성","detail":"응집도는 모듈 내부 기능의 연관성, 결합도는 모듈 사이 의존성이에요. 내부 책임을 한 목적에 집중시키고 모듈 간 의존을 줄여요.","reason":"응집도는 모듈 내부 기능의 연관성, 결합도는 모듈 사이 의존성이에요."},{"n":35,"prompt":"다음 자바 프로그램 조건문에 대해 삼항 조건 연산자를 사용하여\n  옳게 나타낸 것은?\n\n           if (a > b)\n        max = a;\n       else  if (a <= b)\n        max = b;","options":["max = (a > b) ? a : b;","(a > b) ? max = a : max = b;","max = (a <= b) ? a : b;","(a <= b) ? max = a : max = b;"],"answer":0,"image":"data:image/webp;base64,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","sourcePage":3,"topic":"조건 연산자","detail":"조건 ? 참일 때 값 : 거짓일 때 값 형태예요. a > b ? a : b는 둘 중 큰 값을 반환해요.","reason":"조건 ? 참일 때 값 : 거짓일 때 값 형태예요."},{"n":36,"prompt":"다음 중 C언어에서 변수명으로 사용할 수 있는 것은?","options":["8_dei","while","di sum","iAvg"],"answer":3,"image":"","sourcePage":3,"topic":"C 변수 이름","detail":"영문자나 밑줄로 시작하고 뒤에는 숫자를 쓸 수 있어요. 예약어는 이름으로 사용할 수 없고 대소문자를 구분해요.","reason":"영문자나 밑줄로 시작하고 뒤에는 숫자를 쓸 수 있어요."},{"n":37,"prompt":"정보 보안의 3대 요소에 해당하지 않는 것은?","options":["휘발성","기밀성","무결성","가용성"],"answer":0,"image":"","sourcePage":3,"topic":"정보 보안 3요소","detail":"기밀성은 비인가 열람 방지, 무결성은 비인가 변경 방지와 정확성 유지, 가용성은 필요할 때의 접근 가능성이에요.","reason":"해당 문항의 판별 기준과 예시는 아래 상세 개념에서 확인할 수 있어요."},{"n":38,"prompt":"C언어에서 정수 변수 a, b에 각각 1, 2가 저장되어 있을 때 다음\n  식의 연산 결과로 옳은 것은?\n\n     a < b + 2 && a << 1 <= b","options":["0","1","3","5"],"answer":1,"image":"","sourcePage":3,"topic":"C 논리식","detail":"a=1, b=2이므로 a < b는 참이에요. C에서 비교식과 논리식은 참을 1, 거짓을 0으로 반환해요.","reason":"a=1, b=2이므로 a < b는 참이에요."},{"n":39,"prompt":"특정 모듈에 대해서 존재하는 처리 요소들 간의 기능적 연관성을\n  의미하는 것으로 입력이나 에러 처리 같은 유사한 기능을 행하는\n  요소끼리 하나의 요소로 묶는 응집도는?","options":["기능적 응집도","순차적 응집도","논리적 응집도","절차적 응집도"],"answer":2,"image":"","sourcePage":3,"topic":"논리적 응집도","detail":"입력·오류 처리 등 논리적으로 비슷한 기능을 한 모듈에 넣고, 호출 조건으로 그중 하나를 선택하는 방식이에요.","reason":"해당 문항의 판별 기준과 예시는 아래 상세 개념에서 확인할 수 있어요."},{"n":40,"prompt":"스크립트 언어가 아닌 것은?","options":["PHP","Cobol","Basic","Python"],"answer":1,"image":"","sourcePage":3,"topic":"스크립트 언어 분류","reason":"선지 중 COBOL이 출제 기준상 정답이에요.","detail":"COBOL은 전통적으로 업무 데이터 처리에 많이 사용되는 프로그래밍 언어예요. BASIC은 방언에 따라 사용 방식이 다양해요."},{"n":41,"prompt":"SQL의 데이터 조작문(DML)에 해당하는 것은?","options":["CREATE","INSERT","ALTER","DROP"],"answer":1,"image":"","sourcePage":4,"topic":"SQL 명령 분류","reason":"INSERT는 행을 삽입하는 데이터 조작문이에요.","detail":"DDL은 CREATE·ALTER·DROP처럼 구조를 다뤄요. DML은 INSERT·UPDATE·DELETE처럼 데이터를 다뤄요."},{"n":42,"prompt":"다음 중 교차곱을 의미하는 기호는?","options":["∪","∩","-","×"],"answer":3,"image":"","sourcePage":4,"topic":"카티션 곱","detail":"기호 ×는 두 관계의 모든 행 조합을 만드는 카티션 곱이에요. 각각 2행과 3행이면 결과는 6행이에요.","reason":"기호 ×는 두 관계의 모든 행 조합을 만드는 카티션 곱이에요."},{"n":43,"prompt":"A → B 이고 B → C 일 때 A → C를 만족하는 종속 관계를 제거하는\n  정규화 단계는?","options":["1NF → 2NF","2NF → 3NF","3NF → BCNF","비정규 릴레이션 → 1NF"],"answer":1,"image":"","sourcePage":4,"topic":"제3정규형","reason":"A → B → C와 같은 이행적 함수 종속을 제거하는 2NF → 3NF가 해당해요.","detail":"예를 들어 학번 → 학과코드 → 학과명이라면 학과코드와 학과명을 학과 릴레이션으로 분리할 수 있어요."},{"n":44,"prompt":"데이터베이스에서 두 릴레이션을 합병할 때 사용하는 연산자는?","options":["집합 연산자","관계 연산자","비교 연산자","논리 연산자"],"answer":0,"image":"","sourcePage":4,"topic":"관계대수 집합 연산","detail":"합집합·교집합·차집합·카티션 곱은 일반 집합 연산에 속해요. 조인과 프로젝트처럼 관계의 구조를 활용하는 연산은 순수 관계 연산으로 분류해요.","reason":"합집합·교집합·차집합·카티션 곱은 일반 집합 연산에 속해요."},{"n":45,"prompt":"‘학생테이블에서’         3학년이고 컴퓨터공학과인 학생의 이름만 조회하\n  는 SQL문으로 옳바른 것은?","options":["SELECT 이름 FROM 학생 WHERE 학년 = 3 AND 학과 =\n       “컴퓨터공학”;","SELECT 이름 FROM 학생 WHERE 학년 = 3 OR 학과 = “컴퓨\n     터공학”;","SELECT 이름 WHEN 학생 WHERE 학년 = 3 AND 학과 =\n       “컴퓨터공학”;","SELECT 이름 WHEN 학생 WHERE 학년 = 3 OR 학과 =\n       “컴퓨터공학”;"],"answer":0,"image":"","sourcePage":4,"topic":"WHERE 조건 결합","reason":"3학년과 컴퓨터공학과를 모두 만족해야 하므로 AND를 사용해요.","detail":"SELECT 이름 FROM 학생 WHERE 학년 = 3 AND 학과 = '컴퓨터공학';처럼 열·테이블·조건 순으로 작성해요. OR는 조건 하나만 만족해도 포함해요."},{"n":46,"prompt":"관계대수와 관계해석에 대한 설명으로 옳지 않은 것은?","options":["기본적으로 관계대수와 관계해석은 관계 데이터베이스를 처리\n   하는 기능과 능력면에서 동등하다.","관계대수는 질의에 대한 해를 생성하기 위해 수행해야 할 연산\n   의 순서를 명시해야 하므로비절차적,     특징을 가진다.","관계해석은 원하는 정보가 무엇이라는 것만 정의하는 비절차적\n   특징을 가지고 있다.","관계해석은 수학의 프레디킷 해석(Predicate Calculus)에 기반\n   을 두고 있다."],"answer":1,"image":"","sourcePage":4,"topic":"관계대수와 관계해석","reason":"관계대수는 수행할 연산을 표현하는 절차적 방식이에요.","detail":"관계해석은 결과가 만족할 조건을 표현하는 비절차적 방식이에요. 예를 들어 결과가 컴퓨터공학과 학생이라는 조건을 기술해요."},{"n":47,"prompt":"SQL 명령어 중 DDL에 해당하는 것은?","options":["SELECT","UPDATE","DELETE","ALTER"],"answer":3,"image":"","sourcePage":4,"topic":"DDL과 DML","detail":"CREATE·ALTER·DROP은 테이블 등 객체의 정의를 변경해요. DELETE는 테이블의 행을 삭제하는 DML이에요.","reason":"CREATE·ALTER·DROP은 테이블 등 객체의 정의를 변경해요."},{"n":48,"prompt":"한 릴레이션의 기본키를 구성하는 어떠한 속성 값도 널(Null) 값이나\n  중복 값을 가질 수 없다는 것을 의미하는 것은?","options":["개체 무결성 제약 조건","참조 무결성 제약 조건","도메인 무결성 제약 조건","키 무결성 제약 조건"],"answer":0,"image":"","sourcePage":4,"topic":"개체 무결성","reason":"기본키는 행을 유일하게 식별하며 각 구성 열에 NULL이 올 수 없어요.","detail":"복합키 (학번, 과목코드)는 두 값의 조합이 고유해야 해요. 학번이나 과목코드 하나만은 다른 행에서 반복될 수 있어요."},{"n":49,"prompt":"릴레이션을 조작할 때 데이터의 중복으로 인하여 발생하는 이상\n    (Anomaly) 현상이 아닌 것은?","options":["검색 이상","삽입 이상","삭제 이상","갱신 이상"],"answer":0,"image":"","sourcePage":4,"topic":"데이터 이상 현상","reason":"대표 이상 현상은 삽입·삭제·갱신 이상이에요.","detail":"학생 정보와 학과 정보를 한 표에 섞으면 마지막 학생 삭제 때 학과 정보도 사라질 수 있어요. 이는 삭제 이상이에요."},{"n":50,"prompt":"키는 개체 집합에서 고유하게 개체를 식별할 수 있는 속성이다.\n  데이터베이스에서 사용되는 키의 종류에 대한 설명 중 옳지 않은\n  것은?","options":["후보키는 개체들을 고유하게 식별할 수 있는 속성이다.","슈퍼키는 한 릴레이션 내의 속성들의 집합으로 구성된 키이다.","외래키는 다른 릴레이션의 기본키를 참조하는 속성 또는 속성\n   들의 집합이다.","보조키는 후보키 중에서 대표로 선정된 키이다."],"answer":3,"image":"","sourcePage":4,"topic":"후보키·기본키·대체키","reason":"대표 후보키는 기본키이고 남은 후보키는 대체키예요.","detail":"슈퍼키는 유일성, 후보키는 유일성과 최소성을 만족해요. 예를 들어 학번과 이메일이 각각 후보키라면 학번을 기본키로 고를 때 이메일이 대체키예요."},{"n":51,"prompt":"SQL에서 VIEW를 삭제할 때 사용하는 명령은?","options":["ERASE","KILL","DROP","DELETE"],"answer":2,"image":"","sourcePage":4,"topic":"뷰 삭제","detail":"DROP VIEW 이름으로 뷰 정의를 제거해요. CREATE VIEW는 뷰를 만들고 DELETE는 행을 삭제해요.","reason":"DROP VIEW 이름으로 뷰 정의를 제거해요."},{"n":52,"prompt":"해싱에서 서로 다른 두 개 이상의 레코드가 동일한 주소를 갖는\n  현상을 의미하는 것은?","options":["Synonym","Collision","Bucket","Slot"],"answer":1,"image":"data:image/webp;base64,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","sourcePage":4,"topic":"해시 충돌","detail":"서로 다른 키가 같은 위치로 매핑될 때 생겨요. 체이닝은 같은 주소의 항목을 목록에 두고 개방 주소법은 다른 비어 있는 위치를 찾는 방식이에요.","reason":"서로 다른 키가 같은 위치로 매핑될 때 생겨요."},{"n":53,"prompt":"시스템 카탈로그에 대한 설명으로 틀린 것은?","options":["시스템 자신이 필요로 하는 스키마 및 여러 가지 객체에 관한\n   정보를 포함하고 있는 시스템 데이터베이스이다.","시스템 카탈로그에 저장되는 내용을 메타 데이터라고 한다.","데이터 사전이라고도 한다.","일반 사용자는 시스템 테이블의 내용을 검색할 수 없다."],"answer":3,"image":"","sourcePage":4,"topic":"시스템 카탈로그","reason":"일반 사용자도 권한 범위 안에서 시스템 카탈로그를 조회할 수 있어요.","detail":"카탈로그에는 테이블 이름, 열의 자료형, 제약조건 등 데이터에 관한 데이터가 저장돼요. DBMS가 객체 변경을 반영해요."},{"n":54,"prompt":"버블 정렬을 이용한 오름차순 정렬시 다음 자료에 대한 3회전 후의\n  결과는?\n\n                           9, 6, 7, 3, 5","options":["3, 5, 6, 7, 9","6, 3, 5, 7, 9","6, 7, 3, 5, 9","9, 7, 6, 5, 3"],"answer":0,"image":"","sourcePage":4,"topic":"버블 정렬","detail":"오름차순이면 인접한 왼쪽 값이 더 클 때 교환해요. 왼쪽부터 한 회전하면 해당 구간에서 가장 큰 값이 오른쪽 끝으로 이동해요.","reason":"오름차순이면 인접한 왼쪽 값이 더 클 때 교환해요."},{"n":55,"prompt":"데이터베이스에서 아직 알려지지 않거나 모르는 값으로서 “해당\n  없음등의”   이유로 정보 부재를 나타내기 위해 사용하는 특수한\n  데이터 값을 무엇이라 하는가?","options":["원자값(Atomic Value)","참조값(Reference Value)","무결값(Integrity Value)","널 값(Null Value)"],"answer":3,"image":"","sourcePage":4,"topic":"SQL NULL","detail":"NULL은 값이 없거나 알려지지 않았다는 표시예요. 0이나 빈 문자열과 구분하고, 조건 검사에는 IS NULL을 사용해요.","reason":"NULL은 값이 없거나 알려지지 않았다는 표시예요."},{"n":56,"prompt":"아래 SQL 문에서 WHERE 절의 조건이 의미하는 것은?\n\n     SELECT 이름과목점수,      ,\n    FROM 학생\n    WHERE 이름 NOT LIKE  ‘박_ _’;","options":["‘박으로’  시작되는 모든 문자 이름을 검색한다.","‘박으로’  시작하지 않는 모든 문자 이름을 검색한다.","‘박으로’  시작하는 3글자의 문자 이름을 검색한다.","‘박으로’  시작하지 않는 3글자의 문자 이름을 검색한다."],"answer":3,"image":"","sourcePage":4,"topic":"LIKE 문자 수 조건","detail":"밑줄 하나는 문자 하나와 매칭해요. 밑줄 세 개로 길이를 제한하고 NOT LIKE '박%'로 박으로 시작하는 이름을 제외할 수 있어요.","reason":"밑줄 하나는 문자 하나와 매칭해요."},{"n":57,"prompt":"개체관계-  모델의 E-R 다이어그램에서 속성을 의미하는 그래픽\n  표현은?","options":["사각형","타원","마름모","삼각형"],"answer":1,"image":"data:image/webp;base64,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","sourcePage":4,"topic":"E-R 속성 기호","detail":"전통적인 E-R 다이어그램에서 속성은 타원이에요. 키 속성은 타원 안의 속성명에 밑줄을 긋는 것으로 표시할 수 있어요.","reason":"전통적인 E-R 다이어그램에서 속성은 타원이에요."},{"n":58,"prompt":"다음 질의문 실행의 결과는?\n\n     SELECT 가격 FROM 도서가격 WHERE 책번호 =\n     (SELECT 책번호 FROM 도서 WHERE 책명 =  ‘운영체제’);\n\n                      <도서가격>\n    <도서>                책번호   가격\n   책번호   책명        1111    15000\n      1111  운영체제       2222    23000\n      2222  세계지도       3333     7000\n      3333  생활영어       4444     5000","options":["5000","7000","15000","23000"],"answer":2,"image":"","sourcePage":5,"topic":"스칼라 부속 질의","detail":"괄호 안의 SELECT로 책 제목에 해당하는 책번호를 찾고, 그 책번호를 바깥 WHERE 조건에 적용해 가격을 조회해요. 결과의 가격은 15000이에요.","reason":"괄호 안의 SELECT로 책 제목에 해당하는 책번호를 찾고, 그 책번호를 바깥 WHERE 조건에 적용해 가격을 조회해요."},{"n":59,"prompt":"다음에 해당하는 트랜잭션(ACID)의 특성은?\n\n   둘 이상의 트랜잭션이 동시에 병행 실행되는 경우 어느\n   하나의 트랜잭션 실행 중에 다른 트랜잭션의 연산이 끼어\n   들 수 없다.","options":["Atomicity","Consistency","Isolation","Durability"],"answer":2,"image":"","sourcePage":5,"topic":"격리성","reason":"동시에 실행되는 트랜잭션끼리 중간 상태의 간섭을 제어하는 성질은 Isolation이에요.","detail":"예를 들어 다른 트랜잭션이 아직 커밋하지 않은 값을 읽는 문제가 더티 리드예요. 실제 허용 범위는 격리 수준에 따라 달라져요."},{"n":60,"prompt":"다음 설명이 의미하는 것은?\n\n   ㆍ삽입과 삭제가 리스트의 양쪽 끝에서 발생할 수 있는\n     형태이다.\n   ㆍ입력이 한쪽에서만 발생하고 출력은 양쪽에서 일어날\n    수 있는 입력 제한과 입력은 양쪽에서 일어나고 출력\n    은 한 곳에서만 이루어지는 출력 제한이 있다.","options":["스택","큐","다중 스택","데크"],"answer":3,"image":"","sourcePage":5,"topic":"양방향 큐","detail":"데크는 양쪽 끝에서 삽입과 삭제가 가능해요. 한쪽 끝만 사용하면 스택, 다른 쪽 끝에서 꺼내면 큐처럼 쓸 수 있어요.","reason":"데크는 양쪽 끝에서 삽입과 삭제가 가능해요."}]
+[
+  {
+    "n": 1,
+    "prompt": "라우팅(Routing) 프로토콜이 아닌 것은?",
+    "options": [
+      "BGP",
+      "OSPF",
+      "SMTP",
+      "RIP"
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 1,
+    "topic": "라우팅과 메일",
+    "reason": "SMTP는 메일 서버 사이의 메시지 전달에 쓰이므로 경로를 교환하는 라우팅 프로토콜에 속하지 않아요.",
+    "detail": "RIP는 이웃이 알려 준 거리 정보를, OSPF는 링크 상태와 비용을 사용해요. BGP는 자율 시스템 사이에서 경로 속성과 정책을 바탕으로 경로를 선택해요."
+  },
+  {
+    "n": 2,
+    "prompt": "디렉터리 구조 중 중앙에 마스터 파일 디렉터리가 있고 그 아래에 사용자별로 서로 다른 파일 디렉터리가 있는 구조는?",
+    "options": [
+      "1단계 디렉터리 구조",
+      "2단계 디렉터리 구조",
+      "트리 디렉터리 구조",
+      "비순환 그래프 디렉터리 구조"
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 1,
+    "topic": "디렉터리 구조",
+    "detail": "마스터 파일 디렉터리 아래에 사용자별 파일 디렉터리가 있어요. 같은 파일 이름을 사용자별로 가질 수 있어요. 트리 구조는 사용자 디렉터리 아래에 하위 디렉터리를 여러 단계 둘 수 있어요.",
+    "reason": "마스터 파일 디렉터리 아래에 사용자별 파일 디렉터리가 있어요."
+  },
+  {
+    "n": 3,
+    "prompt": "프로세스의 정의 중 틀린 것은?",
+    "options": [
+      "다른 모든 프로세스와 항상 동기적으로만 실행되는 주체이다.",
+      "실행 중인 프로그램",
+      "PCB를 가진 프로그램",
+      "프로세서가 할당되는 실체"
+    ],
+    "answer": 0,
+    "image": "",
+    "sourcePage": 1,
+    "topic": "프로세스",
+    "detail": "프로세스는 실행 중인 프로그램을 말해요. 운영체제는 PID, 상태, 프로그램 카운터 등 프로세스별 관리 정보를 PCB에 보관해요.",
+    "reason": "프로세스들은 서로 독립적인 속도로 진행할 수 있어요. 공유 자원이나 작업 순서 때문에 필요한 지점에서 동기화해요."
+  },
+  {
+    "n": 4,
+    "prompt": "소프트웨어 아키텍처의 4+1 뷰 모델에서 주요 관점에 포함되지 않는 것은?",
+    "options": [
+      "비용 뷰",
+      "논리적 뷰",
+      "프로세스 뷰",
+      "배포 뷰"
+    ],
+    "answer": 0,
+    "image": "",
+    "sourcePage": 1,
+    "topic": "아키텍처 4+1 뷰",
+    "detail": "논리 뷰는 기능 구조, 프로세스 뷰는 동시 실행, 구현 뷰는 소스와 모듈 구성, 배포 뷰는 하드웨어 배치를 나타내요. 원래 모델에서는 배포 관점을 물리적 뷰라고도 불러요. 나머지 하나는 네 뷰를 연결하는 시나리오예요.",
+    "reason": "비용은 설계 시 고려해야 할 요소지만 4+1 모델의 독립된 뷰로 분류하지 않아요."
+  },
+  {
+    "n": 5,
+    "prompt": "사용자 인터페이스(User Interface)에 대한 설명으로 틀린 것은?",
+    "options": [
+      "사용자와 시스템이 정보를 주고받는 상호 작용이 잘 이루어지도록 하는 장치나 소프트웨어를 의미한다.",
+      "편리한 유지보수를 위해 개발자 중심으로 설계되어야 한다.",
+      "배우기가 용이하고 쉽게 사용할 수 있도록 만들어져야 한다.",
+      "사용자 요구사항이 UI에 반영될 수 있도록 구성해야 한다."
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 1,
+    "topic": "사용자 중심 UI",
+    "detail": "사용자가 어떤 정보를 입력해야 하는지, 처리 결과가 무엇인지, 오류가 나면 어떻게 고칠지 쉽게 파악할 수 있어야 해요.",
+    "reason": "사용자 인터페이스 설계의 중심은 사용자가 수행할 작업과 사용 환경이에요. 개발자의 유지보수 편의를 우선한다는 설명은 틀려요."
+  },
+  {
+    "n": 6,
+    "prompt": "GoF(Gang of Four)의 디자인 패턴 중 데코레이터(Decorator)에 대한 설명으로 옳지 않은 것은?",
+    "options": [
+      "구조 패턴에 속한다.",
+      "호환성이 없는 클래스들의 인터페이스를 다른 클래스가 이용할 수 있도록 변환해준다.",
+      "객체 간의 결합을 통해 능동적으로 기능들을 확장할 수 있다.",
+      "임의의 객체에 부가적인 기능을 추가하기 위해 다른 객체들을 덧붙이는 방식으로 구현한다."
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 1,
+    "topic": "Decorator와 Adapter",
+    "reason": "인터페이스를 호환되게 변환하는 설명은 Adapter예요.",
+    "detail": "Decorator는 같은 인터페이스의 객체를 감싸 동작을 추가해요. 예를 들어 입력 스트림을 버퍼링 스트림으로 감쌀 수 있어요."
+  },
+  {
+    "n": 7,
+    "prompt": "RR(Round Robin) 스케줄링에서 시간 할당량이 커질 경우 어떤 스케줄링과 같은 효과를 얻는가?",
+    "options": [
+      "HRN",
+      "FCFS(FIFO)",
+      "SJF",
+      "SRT"
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 1,
+    "topic": "라운드 로빈",
+    "reason": "할당량이 충분히 크면 각 작업이 첫 차례에 완료되어 FCFS와 같아져요.",
+    "detail": "RR은 준비 큐의 앞에서 작업을 꺼내 정해진 시간만 실행해요. 끝나지 않은 작업은 큐 뒤로 돌아가요. 할당량이 너무 작으면 문맥 교환이 잦아져요."
+  },
+  {
+    "n": 8,
+    "prompt": "다음 작업을 FIFO 방식으로 처리할 때 평균 대기 시간은?\n\n작업   도착 시각   CPU 시간\nP1        0         4\nP2        1        10\nP3        4         1\nP4        8         7",
+    "options": [
+      "5",
+      "5.5",
+      "13.75",
+      "3.25"
+    ],
+    "answer": 0,
+    "image": "",
+    "sourcePage": 1,
+    "topic": "FIFO 평균 대기 시간",
+    "detail": "FIFO에서는 앞 작업이 끝나야 다음 작업을 시작해요. 시작 시각 0, 4, 14, 15에서 각 도착 시각 0, 1, 4, 8을 빼요. 완료 시각에서 도착 시각을 빼면 반환 시간이 돼요.",
+    "reason": "도착 순서대로 실행하면 대기 시간은 각각 0, 3, 10, 7이에요. 평균은 (0 + 3 + 10 + 7) ÷ 4 = 5예요."
+  },
+  {
+    "n": 9,
+    "prompt": "소프트웨어 아키텍처 설계 시 고려사항이 아닌 것은?",
+    "options": [
+      "개발자와 사용자 간의 의사소통 도구로 활용될 수 있어야 한다.",
+      "이해하기 쉽고 명확하게 작성해야 한다.",
+      "재사용이 불가능하도록 설계해야 한다.",
+      "이해 관계자들의 품질 요구사항을 반영하여 품질 속성을 결정한다."
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 1,
+    "topic": "아키텍처 설계",
+    "reason": "재사용이 불가능하도록 설계한다는 설명이 틀렸어요.",
+    "detail": "아키텍처는 구성 요소와 관계, 품질 요구를 문서화해요. 사용성·변경 용이성·가용성 등 중요한 품질 속성에 맞춰 설계 결정을 내려요."
+  },
+  {
+    "n": 10,
+    "prompt": "다음 중 가장 결합도가 강한 것은?",
+    "options": [
+      "Data Coupling",
+      "Stamp Coupling",
+      "Content Coupling",
+      "Control Coupling"
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 1,
+    "topic": "내용 결합도",
+    "detail": "다른 모듈의 내부 자료나 코드에 직접 접근하는 내용 결합도가 가장 강해요. 자료 결합은 필요한 값만 전달하므로 결합이 약해요.",
+    "reason": "다른 모듈의 내부 자료나 코드에 직접 접근하는 내용 결합도가 가장 강해요."
+  },
+  {
+    "n": 11,
+    "prompt": "다음 중 빌드 자동화 도구가 아닌 것은?",
+    "options": [
+      "Fedora",
+      "Gradle",
+      "Jenkins",
+      "Maven"
+    ],
+    "answer": 0,
+    "image": "",
+    "sourcePage": 1,
+    "topic": "빌드 자동화",
+    "reason": "Fedora는 리눅스 배포판이에요.",
+    "detail": "Gradle·Maven은 의존성 관리, 컴파일, 패키징을 자동화해요. Jenkins는 이런 도구를 실행하여 빌드·테스트 파이프라인을 자동화할 수 있어요."
+  },
+  {
+    "n": 12,
+    "prompt": "UNIX 시스템에서 파일의 권한 모드 설정에 관한 명령어는?",
+    "options": [
+      "chmod",
+      "cp",
+      "ls",
+      "chown"
+    ],
+    "answer": 0,
+    "image": "",
+    "sourcePage": 1,
+    "topic": "UNIX 파일 권한",
+    "detail": "chmod는 읽기·쓰기·실행 권한을 바꿔요. chown은 소유자를 바꾸고, ls는 파일 목록을 보여 줘요. 예를 들어 chmod 755는 소유자에게 rwx, 나머지에게 r-x를 줘요.",
+    "reason": "chmod는 읽기·쓰기·실행 권한을 바꿔요."
+  },
+  {
+    "n": 13,
+    "prompt": "소프트웨어의 개발 과정에서 소프트웨어의 변경 사항을 관리하기 위해 개발된 일련의 활동은?",
+    "options": [
+      "정규화",
+      "프로토타입",
+      "통합 테스트",
+      "형상 관리"
+    ],
+    "answer": 3,
+    "image": "",
+    "sourcePage": 1,
+    "topic": "형상 관리",
+    "reason": "개발 산출물의 변경 사항을 통제하고 추적하는 활동은 형상 관리예요.",
+    "detail": "코드·문서·환경 설정을 형상 항목으로 관리해요. 기준선을 정하면 특정 버전의 구성과 이후 변경 내용을 확인할 수 있어요."
+  },
+  {
+    "n": 14,
+    "prompt": "LAN의 한 종류인 100Base-T 네트워크에서 사용되는 전송 매체는?",
+    "options": [
+      "Coaxial cable",
+      "Optical cable",
+      "UTP cable",
+      "Microwave cable"
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 1,
+    "topic": "고속 이더넷",
+    "detail": "100BASE-T 계열은 연선 케이블을 사용해 100 Mb/s급 이더넷을 구현해요. 100BASE-TX는 대표적인 UTP 기반 규격이에요.",
+    "reason": "100BASE-T 계열은 연선 케이블을 사용해 100 Mb/s급 이더넷을 구현해요."
+  },
+  {
+    "n": 15,
+    "prompt": "연산 P, V와 정수 변수를 이용하여 동기화 문제를 해결하는 것은?",
+    "options": [
+      "Critical Section",
+      "Monitor",
+      "Semaphore",
+      "Mutual Exclusion"
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 2,
+    "topic": "세마포어",
+    "reason": "P·V 연산과 정수 값을 사용하는 동기화 기법은 세마포어예요.",
+    "detail": "P는 자원 확보를 시도하고, 사용 가능한 자원이 없으면 대기해요. V는 자원을 반환해 대기 중인 작업이 진행할 수 있게 해요."
+  },
+  {
+    "n": 16,
+    "prompt": "파이프 필터 형태의 소프트웨어 아키텍처에 대한 설명으로 옳은 것은?",
+    "options": [
+      "노드와 간선으로 구성된다.",
+      "계층 모델이라고도 한다.",
+      "서브 시스템이 입력 데이터를 받아 처리하고 결과를 다음 서브 시스템으로 넘겨주는 과정을 반복한다.",
+      "3개의 서브 시스템(모델, 뷰, 제어)으로 구성되어 있다."
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 2,
+    "topic": "파이프–필터",
+    "reason": "필터가 입력을 처리하고 결과를 다음 필터에 넘기는 구조예요.",
+    "detail": "필터는 변환, 파이프는 전달을 담당해요. 예를 들어 로그 입력 → 오류 추출 → 형식 변환의 단계로 구성할 수 있어요."
+  },
+  {
+    "n": 17,
+    "prompt": "다음 설명에 해당하는 용어는?\n\n소프트웨어 구현 단계에서 보안 원칙을 적용해 취약점이 생길 가능성을 줄이고 안전성과 신뢰성을 높이는 코딩 방식이다.",
+    "options": [
+      "SDLC",
+      "Secure Coding",
+      "CLASP",
+      "OWASP"
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 2,
+    "topic": "시큐어 코딩",
+    "reason": "구현 중에 취약점을 줄이도록 보안 요소를 고려해 코딩하는 활동이에요.",
+    "detail": "신뢰할 수 없는 입력을 검증하고, 민감한 정보의 노출을 줄이며, 데이터가 명령으로 해석되지 않도록 안전한 API를 사용해요."
+  },
+  {
+    "n": 18,
+    "prompt": "데이터 전송 방식 중 패킷 교환 방식에 대한 설명으로 틀린 것은?",
+    "options": [
+      "가상 회선 방식과 데이터그램 방식이 있다.",
+      "전송에 실패한 패킷의 경우 재전송이 가능하다.",
+      "패킷 단위로 헤더를 추가하므로 패킷별 오버헤드가 발생한다.",
+      "별도의 자원 예약 없이도 모든 패킷의 전송 지연이 일정하게 보장된다."
+    ],
+    "answer": 3,
+    "image": "",
+    "sourcePage": 2,
+    "topic": "패킷 교환",
+    "reason": "패킷마다 네트워크 혼잡과 큐 대기 시간이 달라질 수 있어 일정한 지연은 자동으로 보장되지 않아요.",
+    "detail": "데이터그램은 각 패킷이 독립적으로 전달되고, 가상 회선은 송수신 사이에 논리적 경로를 설정해요. 재전송은 이를 제공하는 계층이나 프로토콜이 처리해요."
+  },
+  {
+    "n": 19,
+    "prompt": "자원 보호 기법 중 접근 제어 행렬에서 수평으로 있는 각 행들만을 따온 것으로서 각 영역에 대한 권한은 객체와 그 객체에 허용된 연산자로 구성되는 것은?",
+    "options": [
+      "Global Table",
+      "Access Control List",
+      "Capability List",
+      "Lock/Key"
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 2,
+    "topic": "접근 제어 행렬",
+    "reason": "수평 행은 주체별 권한 목록이므로 Capability List예요.",
+    "detail": "예를 들어 Alice의 행은 읽을 수 있는 파일들을 보여 줘요. 반대로 파일의 열은 해당 파일에 접근할 수 있는 사용자 목록인 ACL에 해당해요."
+  },
+  {
+    "n": 20,
+    "prompt": "가상기억장치에 대한 설명으로 옳지 않은 것은?",
+    "options": [
+      "기억공간의 확장을 위한 것이다.",
+      "주소 변환 작업이 필요하다.",
+      "운영체제와 하드웨어의 협력으로 구현할 수 있다.",
+      "주기억장치를 보조기억장치처럼 사용한다."
+    ],
+    "answer": 3,
+    "image": "",
+    "sourcePage": 2,
+    "topic": "가상 메모리",
+    "detail": "보조기억장치를 이용해 주기억장치보다 큰 주소 공간을 사용할 수 있게 해요. 접근 중인 페이지가 RAM에 없으면 페이지 폴트가 발생해 필요한 페이지를 적재해요.",
+    "reason": "보조기억장치를 이용해 주기억장치보다 큰 주소 공간을 사용할 수 있게 해요."
+  },
+  {
+    "n": 21,
+    "prompt": "다음 HTML 로그인 양식의 ㉠~㉣에 알맞은 태그와 속성은?\n\n<(㉠) (㉡)=\"post\" (㉢)=\"log01.jsp\">\n  <p>아이디 <input type=\"text\" name=\"id\"></p>\n  <p>암호 <input type=\"password\" name=\"pw\"></p>\n<(㉣)>",
+    "options": [
+      "㉠ form, ㉡ action, ㉢ method, ㉣ /form",
+      "㉠ form, ㉡ method, ㉢ action, ㉣ /form",
+      "㉠ function, ㉡ form, ㉢ method, ㉣ /function",
+      "㉠ function, ㉡ action, ㉢ form, ㉣ /function"
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 2,
+    "topic": "HTML 폼",
+    "detail": "여는 태그에 지정한 속성은 닫는 태그에 반복하지 않아요. 종료 태그는 </form>이고, function은 JavaScript에서 함수를 정의할 때 쓰는 키워드예요.",
+    "reason": "form으로 양식을 감싸고 전송 방식인 post는 method, 처리할 주소인 log01.jsp는 action에 지정해요."
+  },
+  {
+    "n": 22,
+    "prompt": "특정 모듈에 대해서 존재하는 처리 요소들 간의 기능적 연관성을 의미하는 것으로 입력이나 에러 처리 같은 유사한 기능을 행하는 요소끼리 하나의 요소로 묶는 응집도는?",
+    "options": [
+      "교환적 응집도",
+      "순차적 응집도",
+      "논리적 응집도",
+      "절차적 응집도"
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 2,
+    "topic": "논리적 응집도",
+    "detail": "모든 요소가 단 하나의 기능을 위해 협력하면 기능적 응집도예요. 앞 단계의 출력이 다음 단계의 입력으로 이어지면 순차적 응집도예요.",
+    "reason": "입력 처리처럼 목적이 유사한 여러 동작을 한데 묶고 그중 하나를 선택해 실행하면 논리적 응집도예요."
+  },
+  {
+    "n": 23,
+    "prompt": "다음 중 가장 결합도가 강한 것은?",
+    "options": [
+      "Data Coupling",
+      "Stamp Coupling",
+      "Content Coupling",
+      "Control Coupling"
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 2,
+    "topic": "내용 결합도",
+    "detail": "다른 모듈의 내부 자료나 코드에 직접 접근하는 내용 결합도가 가장 강해요. 자료 결합은 필요한 값만 전달하므로 결합이 약해요.",
+    "reason": "다른 모듈의 내부 자료나 코드에 직접 접근하는 내용 결합도가 가장 강해요."
+  },
+  {
+    "n": 24,
+    "prompt": "C에서 기호 상수를 매크로로 정의하는 전처리 지시문은?",
+    "options": [
+      "#include",
+      "#define",
+      "#valuable",
+      "#function"
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 2,
+    "topic": "C 매크로 상수",
+    "detail": "예를 들어 #define SIZE 10 뒤에 오는 int a[SIZE];는 전처리 후 int a[10];이 돼요. #include는 헤더를 포함하고, const는 객체의 형식을 한정해요.",
+    "reason": "#define은 전처리 과정에 사용할 매크로 이름과 치환 내용을 정의해요."
+  },
+  {
+    "n": 25,
+    "prompt": "외부 변수(External Variable)에 대한 설명으로 옳지 않은 것은?",
+    "options": [
+      "외부 변수는 함수 밖에서 선언한다.",
+      "초기화하지 않으면 자동으로 0으로 초기화된다.",
+      "함수가 종료되면 값도 소멸된다.",
+      "다른 파일에 정의된 외부 연결 변수를 extern 선언으로 참조할 수 있다."
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 2,
+    "topic": "C 외부 변수",
+    "reason": "함수가 끝나도 함수 밖 변수는 값이 유지돼요.",
+    "detail": "파일 범위 변수는 정적 저장 기간을 가져 실행 내내 존재해요. 다른 번역 단위의 변수를 extern으로 참조하는 선언은 정의와 구별돼요."
+  },
+  {
+    "n": 26,
+    "prompt": "1부터 1000까지 7의 배수를 모두 더하는 JavaScript 코드에서 ㉠, ㉡에 들어갈 예약어는?\n\nlet r = 0, i = 0;\n(㉠) {\n  i = i + 1;\n  if (i % 7 == 0) {\n    r = r + i;\n  }\n} (㉡) (i < 1000);\nconsole.log(r);",
+    "options": [
+      "㉠-do, ㉡-while",
+      "㉠-do, ㉡-loop",
+      "㉠-while, ㉡-do",
+      "㉠-loop, ㉡-do"
+    ],
+    "answer": 0,
+    "image": "",
+    "sourcePage": 2,
+    "topic": "do–while 반복",
+    "detail": "i는 매번 1씩 증가해요. i를 7로 나눈 나머지가 0일 때만 r에 더해요. 7부터 994까지 142개를 더한 결과는 7 × 142 × 143 ÷ 2 = 71,071이에요.",
+    "reason": "본문을 먼저 실행하고 마지막에 조건을 검사하는 형식은 do { … } while (조건);이에요."
+  },
+  {
+    "n": 27,
+    "prompt": "JavaScript 배열의 끝에 원소를 추가하고 새 배열 길이를 반환하는 메서드는?",
+    "options": [
+      "push",
+      "add",
+      "pop",
+      "shift"
+    ],
+    "answer": 0,
+    "image": "",
+    "sourcePage": 2,
+    "topic": "JavaScript 배열 push",
+    "detail": "push는 배열 끝에 원소를 추가하고 새 길이를 반환해요. pop은 맨 끝 원소를 제거해 반환해요.",
+    "reason": "push는 배열 끝에 원소를 추가하고 새 길이를 반환해요."
+  },
+  {
+    "n": 28,
+    "prompt": "다음 HTML 표를 브라우저에 표시할 때 배경이 노란색인 행은? 머리글부터 행 번호를 센다.\n\n<style>tr:nth-child(even) { background-color: yellow; }</style>\n<table>\n  <thead><tr><th>제목</th></tr></thead>\n  <tbody>\n    <tr><td>본문 A</td></tr>\n    <tr><td>본문 B</td></tr>\n  </tbody>\n  <tfoot><tr><td>합계</td></tr></tfoot>\n</table>",
+    "options": [
+      "1행",
+      "2행",
+      "3행",
+      "4행"
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 3,
+    "topic": "CSS 구조 선택자",
+    "reason": "tbody 안에서 두 번째인 본문 B가 선택돼요. 머리글까지 세면 표 전체에서 세 번째 행이에요.",
+    "detail": ":nth-child(even)은 같은 부모 안에서 자식의 순서가 짝수인 요소를 골라요. thead와 tfoot의 tr은 각각 첫 번째 자식이라 선택되지 않아요."
+  },
+  {
+    "n": 29,
+    "prompt": "C에서 sqrt, pow 등 표준 수학 함수의 선언을 사용하려면 어떤 헤더를 포함해야 하는가?",
+    "options": [
+      "stdio.h",
+      "math.h",
+      "stdlib.h",
+      "time.h"
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 3,
+    "topic": "C 표준 헤더",
+    "detail": "sqrt, pow 같은 수학 함수는 math.h에 선언돼요. stdio.h는 입출력, stdlib.h는 동적 할당과 문자열의 수 변환 등을 제공해요.",
+    "reason": "sqrt, pow 같은 수학 함수는 math.h에 선언돼요."
+  },
+  {
+    "n": 30,
+    "prompt": "객체지향의 주요 개념에 대한 설명으로 틀린 것은?",
+    "options": [
+      "캡슐화는 상위 클래스에서 속성이나 연산을 전달받아 새로운 형태의 클래스로 확장하여 사용하는 것을 의미한다.",
+      "객체는 실세계에 존재하거나 생각할 수 있는 것을 말한다.",
+      "클래스는 하나 이상의 유사한 객체들을 묶어 공통된 특성을 표현한 것이다.",
+      "다형성은 같은 메시지나 메서드 호출에도 객체의 실제 타입에 따라 다르게 동작할 수 있는 성질이다."
+    ],
+    "answer": 0,
+    "image": "",
+    "sourcePage": 3,
+    "topic": "캡슐화와 정보 은닉",
+    "detail": "내부 데이터와 동작을 객체 안에 묶고 공개 메서드로 필요한 부분만 노출해요. 구현 변경이 호출자에게 전파되는 범위가 줄어요.",
+    "reason": "상위 클래스의 속성과 동작을 물려받아 확장하는 개념은 상속이에요. 캡슐화는 상태와 동작을 한 단위로 묶는 개념이에요."
+  },
+  {
+    "n": 31,
+    "prompt": "바람직한 소프트웨어 설계 지침이 아닌 것은?",
+    "options": [
+      "적당한 모듈의 크기를 유지한다.",
+      "모듈 간의 접속 관계를 분석하여 복잡도와 중복을 줄인다.",
+      "모듈 간의 결합도는 강할수록 바람직하다.",
+      "모듈 간의 효과적인 제어를 위해 설계에서 계층적 자료 조직이 제시되어야 한다."
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 3,
+    "topic": "모듈 설계",
+    "detail": "모듈 사이의 결합은 낮추고 모듈 내부의 응집은 높여요. 예를 들어 다른 모듈의 내부 변수에 직접 접근하는 대신 공개 인터페이스를 호출해요.",
+    "reason": "모듈 사이의 결합은 낮추고 모듈 내부의 응집은 높여요."
+  },
+  {
+    "n": 32,
+    "prompt": "추상 클래스에 대한 설명으로 틀린 것은?",
+    "options": [
+      "자식 클래스에서 구현하려는 기능들의 공통점만을 모은 것이다.",
+      "인스턴스 생성이 불가능하다.",
+      "추상 클래스는 자신의 하위 클래스를 상속받아 그 기능을 구체화한다.",
+      "자식 클래스의 인스턴스를 생성하는 방식으로 사용한다."
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 3,
+    "topic": "추상 클래스 상속 방향",
+    "reason": "상속 방향이 뒤바뀌었어요. 구체 클래스가 추상 클래스를 상속하고 추상 메서드를 구현해요.",
+    "detail": "예를 들어 class Circle extends Shape라면 Circle이 하위 클래스예요. 추상 클래스인 Shape는 직접 생성할 수 없지만 구체 클래스인 Circle의 인스턴스는 만들 수 있어요."
+  },
+  {
+    "n": 33,
+    "prompt": "JavaScript에서 안내 문구가 \"title\"이고 입력 칸의 기본값이 \"default\"인 대화상자를 여는 코드는?",
+    "options": [
+      "alert(\"title\", \"default\")",
+      "prompt(\"title\", \"default\")",
+      "alert(\"default\", \"title\")",
+      "prompt(\"default\", \"title\")"
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 3,
+    "topic": "JavaScript prompt",
+    "reason": "안내 문구 title과 기본값 default가 있는 입력창은 prompt(\"title\", \"default\")로 띄워요.",
+    "detail": "prompt는 입력 문자열 또는 취소 시 null을 반환해요. confirm은 불리언 값을 반환하고 alert는 메시지만 표시해요."
+  },
+  {
+    "n": 34,
+    "prompt": "모듈을 설계하기 위해서 바람직한 응집도(Cohesion)와 결합도 (Coupling)의 관계는?",
+    "options": [
+      "응집도는 약하고 결합도는 강해야 한다.",
+      "응집도는 강하고 결합도는 약해야 한다.",
+      "응집도도 약하고 결합도도 약해야 한다.",
+      "응집도도 강하고 결합도도 강해야 한다."
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 3,
+    "topic": "모듈 독립성",
+    "detail": "예를 들어 결제 모듈은 결제 처리에 집중하고 주문 모듈과는 필요한 번호와 금액만 주고받으면 내부 구현 변경의 영향이 줄어요.",
+    "reason": "한 모듈 안의 일은 긴밀하게 관련되도록 응집도를 높이고, 서로 다른 모듈 사이의 의존성은 줄여 결합도를 낮춰요."
+  },
+  {
+    "n": 35,
+    "prompt": "다음 Java 조건문과 같은 결과를 내는 삼항 조건 연산식은?\n\nif (a > b)\n  max = a;\nelse if (a <= b)\n  max = b;",
+    "options": [
+      "max = (a > b) ? a : b;",
+      "(a > b) ? max = a : max = b;",
+      "max = (a <= b) ? a : b;",
+      "(a <= b) ? max = a : max = b;"
+    ],
+    "answer": 0,
+    "image": "",
+    "sourcePage": 3,
+    "topic": "조건 연산자",
+    "detail": "조건식에서는 물음표 뒤가 참일 때의 값이고 콜론 뒤가 거짓일 때의 값이에요. 조건을 a <= b로 바꾸면 선택할 두 값도 서로 바꿔야 해요.",
+    "reason": "a가 더 크면 a를, 그 외에는 b를 선택한 다음 그 값을 max에 대입해요."
+  },
+  {
+    "n": 36,
+    "prompt": "다음 중 C언어에서 변수명으로 사용할 수 있는 것은?",
+    "options": [
+      "8_dei",
+      "while",
+      "di sum",
+      "iAvg"
+    ],
+    "answer": 3,
+    "image": "",
+    "sourcePage": 3,
+    "topic": "C 변수 이름",
+    "detail": "영문자나 밑줄로 시작하고 뒤에는 숫자를 쓸 수 있어요. 예약어는 이름으로 사용할 수 없고 대소문자를 구분해요.",
+    "reason": "영문자나 밑줄로 시작하고 뒤에는 숫자를 쓸 수 있어요."
+  },
+  {
+    "n": 37,
+    "prompt": "정보 보안의 3대 요소에 해당하지 않는 것은?",
+    "options": [
+      "휘발성",
+      "기밀성",
+      "무결성",
+      "가용성"
+    ],
+    "answer": 0,
+    "image": "",
+    "sourcePage": 3,
+    "topic": "정보 보안 3요소",
+    "detail": "기밀성은 비인가 열람 방지, 무결성은 비인가 변경 방지와 정확성 유지, 가용성은 필요할 때의 접근 가능성이에요.",
+    "reason": "정보 보안의 세 목표는 기밀성, 무결성, 가용성이에요. 휘발성은 전원이 끊기면 데이터가 사라지는 메모리 등의 성질이에요."
+  },
+  {
+    "n": 38,
+    "prompt": "C언어에서 정수 변수 a, b에 각각 1, 2가 저장되어 있을 때 다음 식의 연산 결과로 옳은 것은?\n\na < b + 2 && a << 1 <= b",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "5"
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 3,
+    "topic": "C 논리식",
+    "detail": "덧셈과 비트 이동을 관계 연산보다 먼저 계산해요. 1을 왼쪽으로 한 비트 옮기면 2이고, C의 논리 AND는 두 피연산자가 모두 0이 아닐 때 정수 1을 반환해요.",
+    "reason": "1 < 2 + 2는 참이고 (1 << 1) <= 2도 참이에요. 두 조건을 &&로 결합한 결과는 1이에요."
+  },
+  {
+    "n": 39,
+    "prompt": "특정 모듈에 대해서 존재하는 처리 요소들 간의 기능적 연관성을 의미하는 것으로 입력이나 에러 처리 같은 유사한 기능을 행하는 요소끼리 하나의 요소로 묶는 응집도는?",
+    "options": [
+      "기능적 응집도",
+      "순차적 응집도",
+      "논리적 응집도",
+      "절차적 응집도"
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 3,
+    "topic": "논리적 응집도",
+    "detail": "모든 요소가 단 하나의 기능을 위해 협력하면 기능적 응집도예요. 앞 단계의 출력이 다음 단계의 입력으로 이어지면 순차적 응집도예요.",
+    "reason": "입력 처리처럼 목적이 유사한 여러 동작을 한데 묶고 그중 하나를 선택해 실행하면 논리적 응집도예요."
+  },
+  {
+    "n": 40,
+    "prompt": "스크립트 언어가 아닌 것은?",
+    "options": [
+      "PHP",
+      "COBOL",
+      "JavaScript",
+      "Python"
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 3,
+    "topic": "스크립트 언어 분류",
+    "reason": "COBOL은 전통적으로 업무용 프로그램을 작성하고 컴파일해 사용하는 언어예요.",
+    "detail": "PHP, JavaScript, Python은 스크립트 작성에 널리 쓰여요. 실제 실행 과정에서 중간 코드 컴파일이나 JIT를 사용하는 구현도 있어요."
+  },
+  {
+    "n": 41,
+    "prompt": "SQL의 데이터 조작문(DML)에 해당하는 것은?",
+    "options": [
+      "CREATE",
+      "INSERT",
+      "ALTER",
+      "DROP"
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "SQL 명령 분류",
+    "reason": "INSERT는 행을 삽입하는 데이터 조작문이에요.",
+    "detail": "DDL은 CREATE·ALTER·DROP처럼 구조를 다뤄요. DML은 INSERT·UPDATE·DELETE처럼 데이터를 다뤄요."
+  },
+  {
+    "n": 42,
+    "prompt": "다음 중 교차곱을 의미하는 기호는?",
+    "options": [
+      "∪",
+      "∩",
+      "-",
+      "×"
+    ],
+    "answer": 3,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "카티션 곱",
+    "detail": "기호 ×는 두 관계의 모든 행 조합을 만드는 카티션 곱이에요. 각각 2행과 3행이면 결과는 6행이에요.",
+    "reason": "기호 ×는 두 관계의 모든 행 조합을 만드는 카티션 곱이에요."
+  },
+  {
+    "n": 43,
+    "prompt": "기본키 A와 일반 속성 B, C 사이에 A → B, B → C가 성립하고 B가 슈퍼키가 아닐 때, C의 이행적 함수 종속을 제거하는 정규화 단계는?",
+    "options": [
+      "1NF → 2NF",
+      "2NF → 3NF",
+      "3NF → BCNF",
+      "비정규 릴레이션 → 1NF"
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "제3정규형",
+    "reason": "A → B → C와 같은 이행적 함수 종속을 제거하는 2NF → 3NF가 해당해요.",
+    "detail": "예를 들어 학번 → 학과코드 → 학과명이라면 학과코드와 학과명을 학과 릴레이션으로 분리할 수 있어요."
+  },
+  {
+    "n": 44,
+    "prompt": "두 릴레이션의 속성 구성이 합집합과 호환될 때 두 릴레이션의 튜플을 합치는 UNION은 어느 분류에 속하는가?",
+    "options": [
+      "집합 연산자",
+      "관계 연산자",
+      "비교 연산자",
+      "논리 연산자"
+    ],
+    "answer": 0,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "관계대수 집합 연산",
+    "detail": "합집합을 적용하려면 열 수가 같고 대응하는 열의 도메인이 서로 호환돼야 해요. 조인은 조건에 맞는 두 행을 가로로 연결한다는 점에서 달라요.",
+    "reason": "합집합은 두 릴레이션 중 한쪽 이상에 속한 튜플을 모으는 일반 집합 연산이에요."
+  },
+  {
+    "n": 45,
+    "prompt": "학생 테이블에서 학년이 3이고 학과가 ‘컴퓨터공학’인 학생의 이름만 조회하는 SQL 문은?",
+    "options": [
+      "SELECT 이름 FROM 학생 WHERE 학년 = 3 AND 학과 = '컴퓨터공학';",
+      "SELECT 이름 FROM 학생 WHERE 학년 = 3 OR 학과 = '컴퓨터공학';",
+      "SELECT 이름 WHEN 학생 WHERE 학년 = 3 AND 학과 = '컴퓨터공학';",
+      "SELECT 이름 WHEN 학생 WHERE 학년 = 3 OR 학과 = '컴퓨터공학';"
+    ],
+    "answer": 0,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "WHERE 조건 결합",
+    "reason": "3학년과 컴퓨터공학과를 모두 만족해야 하므로 AND를 사용해요.",
+    "detail": "SELECT 이름 FROM 학생 WHERE 학년 = 3 AND 학과 = '컴퓨터공학';처럼 열·테이블·조건 순으로 작성해요. OR는 조건 하나만 만족해도 포함해요."
+  },
+  {
+    "n": 46,
+    "prompt": "관계대수와 관계해석에 대한 설명으로 옳지 않은 것은?",
+    "options": [
+      "기본적으로 관계대수와 관계해석은 관계 데이터베이스를 처리하는 기능과 능력면에서 동등하다.",
+      "관계대수는 질의에 대한 해를 생성하기 위해 수행해야 할 연산의 순서를 명시해야 하므로 비절차적 특징을 가진다.",
+      "관계해석은 원하는 정보가 무엇이라는 것만 정의하는 비절차적 특징을 가지고 있다.",
+      "관계해석은 수학의 프레디킷 해석(Predicate Calculus)에 기반을 두고 있다."
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "관계대수와 관계해석",
+    "reason": "관계대수는 수행할 연산을 표현하는 절차적 방식이에요.",
+    "detail": "관계해석은 결과가 만족할 조건을 표현하는 비절차적 방식이에요. 예를 들어 결과가 컴퓨터공학과 학생이라는 조건을 기술해요."
+  },
+  {
+    "n": 47,
+    "prompt": "SQL 명령어 중 DDL에 해당하는 것은?",
+    "options": [
+      "SELECT",
+      "UPDATE",
+      "DELETE",
+      "ALTER"
+    ],
+    "answer": 3,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "DDL과 DML",
+    "detail": "CREATE·ALTER·DROP은 테이블 등 객체의 정의를 변경해요. DELETE는 테이블의 행을 삭제하는 DML이에요.",
+    "reason": "CREATE·ALTER·DROP은 테이블 등 객체의 정의를 변경해요."
+  },
+  {
+    "n": 48,
+    "prompt": "릴레이션의 기본키를 구성하는 각 속성에 NULL이 올 수 없고, 기본키 값의 조합은 유일해야 한다는 제약 조건은?",
+    "options": [
+      "개체 무결성 제약 조건",
+      "참조 무결성 제약 조건",
+      "도메인 무결성 제약 조건",
+      "키 무결성 제약 조건"
+    ],
+    "answer": 0,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "개체 무결성",
+    "reason": "기본키로 모든 행을 명확하게 식별할 수 있도록 하는 규칙이 개체 무결성이에요.",
+    "detail": "기본키가 (학번, 과목코드)라면 한 학생의 여러 과목 수강이 가능해요. 두 열 중 어느 쪽에도 NULL은 올 수 없고, 같은 학번과 과목코드의 쌍은 중복될 수 없어요."
+  },
+  {
+    "n": 49,
+    "prompt": "릴레이션을 조작할 때 데이터의 중복으로 인하여 발생하는 이상 (Anomaly) 현상이 아닌 것은?",
+    "options": [
+      "검색 이상",
+      "삽입 이상",
+      "삭제 이상",
+      "갱신 이상"
+    ],
+    "answer": 0,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "데이터 이상 현상",
+    "reason": "대표 이상 현상은 삽입·삭제·갱신 이상이에요.",
+    "detail": "학생 정보와 학과 정보를 한 표에 섞으면 마지막 학생 삭제 때 학과 정보도 사라질 수 있어요. 이는 삭제 이상이에요."
+  },
+  {
+    "n": 50,
+    "prompt": "키는 개체 집합에서 고유하게 개체를 식별할 수 있는 속성이다. 데이터베이스에서 사용되는 키의 종류에 대한 설명 중 옳지 않은 것은?",
+    "options": [
+      "후보키는 유일성과 최소성을 만족하는 속성 집합이다.",
+      "슈퍼키는 릴레이션에서 각 튜플을 유일하게 식별하는 속성 집합이다.",
+      "외래키는 같은 테이블이나 다른 테이블의 기본키 등 고유한 키를 참조한다.",
+      "보조키는 후보키 중에서 대표로 선정된 키이다."
+    ],
+    "answer": 3,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "후보키·기본키·대체키",
+    "reason": "대표 후보키는 기본키이고 남은 후보키는 대체키예요.",
+    "detail": "슈퍼키는 유일성, 후보키는 유일성과 최소성을 만족해요. 예를 들어 학번과 이메일이 각각 후보키라면 학번을 기본키로 고를 때 이메일이 대체키예요."
+  },
+  {
+    "n": 51,
+    "prompt": "SQL에서 VIEW를 삭제할 때 사용하는 명령은?",
+    "options": [
+      "ERASE",
+      "KILL",
+      "DROP",
+      "DELETE"
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "뷰 삭제",
+    "detail": "DROP VIEW 이름으로 뷰 정의를 제거해요. CREATE VIEW는 뷰를 만들고 DELETE는 행을 삭제해요.",
+    "reason": "DROP VIEW 이름으로 뷰 정의를 제거해요."
+  },
+  {
+    "n": 52,
+    "prompt": "해싱에서 서로 다른 두 개 이상의 레코드가 동일한 주소를 갖는 현상을 의미하는 것은?",
+    "options": [
+      "Synonym",
+      "Collision",
+      "Bucket",
+      "Slot"
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "해시 충돌",
+    "detail": "서로 다른 키가 같은 위치로 매핑될 때 생겨요. 체이닝은 같은 주소의 항목을 목록에 두고 개방 주소법은 다른 비어 있는 위치를 찾는 방식이에요.",
+    "reason": "서로 다른 키가 같은 위치로 매핑될 때 생겨요."
+  },
+  {
+    "n": 53,
+    "prompt": "시스템 카탈로그에 대한 설명으로 틀린 것은?",
+    "options": [
+      "시스템 자신이 필요로 하는 스키마 및 여러 가지 객체에 관한 정보를 포함하고 있는 시스템 데이터베이스이다.",
+      "시스템 카탈로그에 저장되는 내용을 메타 데이터라고 한다.",
+      "데이터 사전이라고도 한다.",
+      "일반 사용자는 시스템 테이블의 내용을 검색할 수 없다."
+    ],
+    "answer": 3,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "시스템 카탈로그",
+    "reason": "일반 사용자도 권한 범위 안에서 시스템 카탈로그를 조회할 수 있어요.",
+    "detail": "카탈로그에는 테이블 이름, 열의 자료형, 제약조건 등 데이터에 관한 데이터가 저장돼요. DBMS가 객체 변경을 반영해요."
+  },
+  {
+    "n": 54,
+    "prompt": "버블 정렬을 이용한 오름차순 정렬시 다음 자료에 대한 3회전 후의 결과는?\n\n9, 6, 7, 3, 5",
+    "options": [
+      "3, 5, 6, 7, 9",
+      "6, 3, 5, 7, 9",
+      "6, 7, 3, 5, 9",
+      "9, 7, 6, 5, 3"
+    ],
+    "answer": 0,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "버블 정렬",
+    "detail": "오름차순이면 인접한 왼쪽 값이 더 클 때 교환해요. 왼쪽부터 한 회전하면 해당 구간에서 가장 큰 값이 오른쪽 끝으로 이동해요.",
+    "reason": "왼쪽부터 비교하면 1회전 후 6, 7, 3, 5, 9이고 2회전 후 6, 3, 5, 7, 9예요. 3회전 후에는 3, 5, 6, 7, 9가 돼요."
+  },
+  {
+    "n": 55,
+    "prompt": "데이터베이스에서 값이 알려지지 않았거나 해당 사항이 없다는 사실을 나타내는 표시는?",
+    "options": [
+      "원자값(Atomic Value)",
+      "참조값(Reference Value)",
+      "무결값(Integrity Value)",
+      "널 값(Null Value)"
+    ],
+    "answer": 3,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "SQL NULL",
+    "detail": "NULL은 값이 없거나 알려지지 않았다는 표시예요. 0이나 빈 문자열과 구분하고, 조건 검사에는 IS NULL을 사용해요.",
+    "reason": "NULL은 값이 없거나 알려지지 않았다는 표시예요."
+  },
+  {
+    "n": 56,
+    "prompt": "이름 열에 NULL이 없을 때 다음 SQL 문이 선택하는 행은?\n\nSELECT 이름, 과목, 점수\nFROM 학생\nWHERE 이름 NOT LIKE '박__';",
+    "options": [
+      "이름이 ‘박’으로 시작하는 모든 행",
+      "이름이 ‘박’으로 시작하지 않는 모든 행",
+      "이름이 ‘박’으로 시작하는 세 글자인 행",
+      "이름이 ‘박’으로 시작하는 세 글자인 경우만 제외한 모든 행"
+    ],
+    "answer": 3,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "LIKE 문자 수 조건",
+    "detail": "‘박지수’는 제외되지만 ‘박준’, ‘박하늘빛’, ‘김지수’는 포함돼요. 길이와 관계없이 ‘박’으로 시작하는 이름을 모두 제외하려면 NOT LIKE '박%'를 써요.",
+    "reason": "‘박__’은 ‘박’ 뒤에 정확히 두 글자가 오는 패턴이에요. NOT LIKE는 이 패턴과 일치하는 경우만 제외해요."
+  },
+  {
+    "n": 57,
+    "prompt": "개체-관계 모델의 E-R 다이어그램에서 속성을 의미하는 그래픽 표현은?",
+    "options": [
+      "사각형",
+      "타원",
+      "마름모",
+      "삼각형"
+    ],
+    "answer": 1,
+    "image": "",
+    "sourcePage": 4,
+    "topic": "E-R 속성 기호",
+    "detail": "전통적인 E-R 다이어그램에서 속성은 타원이에요. 키 속성은 타원 안의 속성명에 밑줄을 긋는 것으로 표시할 수 있어요.",
+    "reason": "전통적인 E-R 다이어그램에서 속성은 타원이에요."
+  },
+  {
+    "n": 58,
+    "prompt": "다음 두 테이블에서 SQL 문을 실행한 결과는?\n\n도서 (책번호, 책명)\n1111  운영체제\n2222  세계지도\n3333  생활영어\n\n도서가격 (책번호, 가격)\n1111  15000\n2222  23000\n3333   7000\n4444   5000\n\nSELECT 가격 FROM 도서가격\nWHERE 책번호 = (\n  SELECT 책번호 FROM 도서 WHERE 책명 = '운영체제'\n);",
+    "options": [
+      "5000",
+      "7000",
+      "15000",
+      "23000"
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 5,
+    "topic": "스칼라 부속 질의",
+    "detail": "등호 오른쪽의 스칼라 부속 질의는 한 열에서 한 값만 반환해야 해요. 책명이 같은 행이 여러 개라면 책번호도 여러 개가 되어 일반적인 SQL에서는 오류가 나요.",
+    "reason": "안쪽 질의에서 책명 ‘운영체제’의 책번호 1111을 찾고, 도서가격에서 이 번호에 해당하는 15000을 반환해요."
+  },
+  {
+    "n": 59,
+    "prompt": "다음 설명에 해당하는 트랜잭션의 ACID 특성은?\n\n여러 트랜잭션을 동시에 실행할 때 서로의 작업이 부적절하게 간섭하지 않도록 중간 결과의 노출과 상호작용을 제어한다.",
+    "options": [
+      "Atomicity",
+      "Consistency",
+      "Isolation",
+      "Durability"
+    ],
+    "answer": 2,
+    "image": "",
+    "sourcePage": 5,
+    "topic": "격리성",
+    "reason": "동시에 실행되는 트랜잭션끼리 중간 상태의 간섭을 제어하는 성질은 Isolation이에요.",
+    "detail": "예를 들어 다른 트랜잭션이 아직 커밋하지 않은 값을 읽는 문제가 더티 리드예요. 실제 허용 범위는 격리 수준에 따라 달라져요."
+  },
+  {
+    "n": 60,
+    "prompt": "다음 설명에 해당하는 자료 구조는?\n\n• 리스트의 양쪽 끝에서 삽입과 삭제가 가능하다.\n• 삽입을 한쪽으로 제한하거나 삭제를 한쪽으로 제한한 변형이 있다.",
+    "options": [
+      "스택",
+      "큐",
+      "다중 스택",
+      "데크"
+    ],
+    "answer": 3,
+    "image": "",
+    "sourcePage": 5,
+    "topic": "양방향 큐",
+    "detail": "데크는 양쪽 끝에서 삽입과 삭제가 가능해요. 한쪽 끝만 사용하면 스택, 다른 쪽 끝에서 꺼내면 큐처럼 쓸 수 있어요.",
+    "reason": "데크는 양쪽 끝에서 삽입과 삭제가 가능해요."
+  }
+]
